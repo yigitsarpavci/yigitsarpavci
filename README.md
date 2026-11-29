@@ -17,6 +17,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 | Project | What it is | Stack | Proof |
 | :-- | :-- | :-- | :-- |
+| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** | Procedural open-world alpine sports game (2 maps, 30 runs, 20 lifts, backcountry heli-ski, procedural IK character & physics, custom URP/WebGL2 shaders, NPC obstacle avoidance) | C#, Unity 6 (URP), HLSL, WebGL | 321 EditMode tests · automated playtests · 3.2x FPS speedup · macOS & WebGL builds |
 | **[Garmin Athlete Analytics](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR training-load modeling, LLM coaching, native macOS app | Python, MCP, pandas, Swift | 100+ tests · 76% coverage · CI · CodeQL |
 | **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)** | One app: a simulated exchange (price-time order book, settlement, market maker), personal finance and portfolio risk, and a trading bot that trades on the book with synthetic or live Yahoo Finance prices | FastAPI, PostgreSQL, Next.js 16, Docker | 143 tests · 75% coverage · full-stack Docker CI · CodeQL |
 | **[Enterprise Operations Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard)** | Workforce delegation, daily audits and an SOP knowledge base with signed-session RBAC across Next.js and an Express API | Next.js 16, Express 5, Prisma, TypeORM | 23 tests · 97% API coverage · lint-clean CI · CodeQL |
@@ -29,9 +30,9 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 ### Technical Skills
 
-- **Languages:** Python, Java, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
+- **Languages:** Python, Java, C#, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
 - **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
-- **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, WebAssembly, Qt 6
+- **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
 

@@ -2,7 +2,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[default]{sourcesanspro}
-\usepackage[a4paper, margin=0.75cm, top=0.75cm, bottom=0.70cm]{geometry}
+\usepackage[a4paper, margin=0.75cm, top=0.62cm, bottom=0.58cm]{geometry}
 \setlength{\paperwidth}{210mm}
 \setlength{\paperheight}{297mm}
 \sloppy
@@ -17,11 +17,11 @@
 \setlength{\parindent}{0pt}
 
 \newcommand{\sechead}[1]{%
-    \vspace{11.0pt}%
+    \vspace{6.5pt}%
     {\fontsize{10.0}{12.0}\textbf{\MakeUppercase{#1}}\par}%
-    \vspace{2.4pt}%
+    \vspace{1.8pt}%
     \hrule height 0.5pt%
-    \vspace{4.6pt}%
+    \vspace{3.4pt}%
 }
 
 \newcommand{\entry}[2]{%
@@ -57,7 +57,7 @@
     \item \desc{Extracurriculars: Executive Board Member \& DJ at Radyo Bo\u{g}azi\c{c}i; Active Member at ESTIEM; Work and Travel USA; Student-Athlete (sailing, skiing \& windsurfing).}
     \item \desc{Volunteering: Volunteering Open Call Member at Industrial Engineering Club (B\"{U}YAK); Educational Mentor to high school students.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{Kabata\c{s} Boys' High School}{09/2018 -- 06/2023}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
@@ -71,21 +71,21 @@
    \item \desc{Build Model Context Protocol (MCP) integrations and RESTful backend pipelines that automate enterprise data extraction for internal teams.}
    \item \desc{Add request schema validation and throughput tuning to internal REST APIs using AI-assisted development workflows.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{180 Degrees Consulting \textnormal{--- Junior Consultant}}{10/2026 -- Present}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
    \item \desc{Deliver strategic advisory for social enterprises and non-profits through data-driven market research and stakeholder benchmarking.}
    \item \desc{Build operational roadmaps and financial impact models to optimize resource allocation and project reach, using qualitative and quantitative analysis.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{Akbank \textnormal{--- Site Reliability Engineering Intern}}{07/2026 -- 08/2026}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
    \item \desc{Designed Dynatrace and Grafana observability dashboards and proactive alerting for core banking services to detect incidents earlier.}
    \item \desc{Triaged production Linux nodes through log analysis and server diagnostics to accelerate root-cause analysis.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{Smash Mate \textnormal{--- Software Engineering Intern}}{06/2026 -- 07/2026}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
@@ -95,12 +95,19 @@
 
 \sechead{Technical Projects}
 
+\entry{\href{https://github.com/yigitsarpavci/mountain-game}{Open-World Alpine Sports Game (Mountain Game)}}{C\#, Unity 6 (URP), HLSL, WebGL}
+\begin{itemize}[leftmargin=1.1em, itemsep=1.0pt, parsep=0pt, topsep=1.0pt]
+   \item \desc{Architected a 21k-LOC procedural open-world ski game (2 maps, 20 lifts, backcountry heli-ski, NPCs) with pure-math physics.}
+   \item \desc{Built procedural IK animation, custom WebGL2/URP shaders, 321 automated tests, and profiled a 3.2x frame-time speedup.}
+\end{itemize}
+\vspace{3.6pt}
+
 \entry{\href{https://github.com/yigitsarpavci/garmin-athlete-analytics-platform}{Garmin Athlete Analytics Platform}}{Python, MCP, pandas, Swift}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
    \item \desc{Engineered an end-to-end platform ingesting 93 days of Garmin data (1 Hz .fit streams, 5-min HRV) via MCP to model ACWR training load.}
    \item \desc{Built a one-screen dashboard with LLM coaching, an adaptive Garmin session keep-alive, a native macOS app, and 100+ tests in CI.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{\href{https://github.com/yigitsarpavci/trading-platform}{Trading Platform: Exchange \& Algorithmic Trading Engine}}{Python, FastAPI, PostgreSQL, Next.js, Docker}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
@@ -108,14 +115,14 @@
    \item \desc{Embedded a 2s-loop trading bot (z-score breakout entries, stop-distance sizing, 6 exit rules) that trades on that book via IOC orders.}
    \item \desc{Shipped a Next.js 16 app with portfolio-risk \& AI advisory, live Yahoo Finance or synthetic feeds, 143 tests (75\% coverage), and Docker CI.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 \entry{\href{https://github.com/yigitsarpavci/enterprise-admin-dashboard}{Enterprise Operations \& Knowledge Platform}}{Next.js, Express 5, TypeORM, Prisma}
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
    \item \desc{Built a full-stack workforce delegation, daily audit, and SOP knowledge-base platform with department productivity benchmarking.}
    \item \desc{Enforced signed-session RBAC across Next.js middleware and an Express 5 API (SWR optimistic UI); 23 tests and lint-clean CI.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 
 \entry{\href{https://github.com/yigitsarpavci/restaurant-floor-plan-saas}{Restaurant Operations \& Table Management SaaS}}{Next.js, Zustand, Prisma, Zod}
@@ -123,7 +130,7 @@
    \item \desc{Developed a multi-tenant restaurant SaaS with a drag-and-drop floor-plan canvas, walk-in queues, and multi-table merging.}
    \item \desc{Secured it with signed sessions, bcrypt, and per-action tenant authorization; Zod validation, unit and Playwright e2e tests in CI.}
 \end{itemize}
-\vspace{5.0pt}
+\vspace{3.0pt}
 
 
 \entry{Additional Projects}{}
@@ -139,9 +146,9 @@
 \sechead{Technical Skills, Languages \& Interests}
 
 \begin{itemize}[leftmargin=1.1em, itemsep=1.2pt, parsep=0pt, topsep=1.2pt]
-    \item \desc{\textbf{Programming Languages:} Python, Java, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 \& RISC-V Assembly, SystemVerilog}
+    \item \desc{\textbf{Programming Languages:} Python, Java, C\#, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 \& RISC-V Assembly, SystemVerilog}
     \item \desc{\textbf{Backend \& Data:} FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM}
-    \item \desc{\textbf{Frontend \& Tooling:} Next.js, React, React Native, Tailwind, Linux, Git, Docker, GitHub Actions, Dynatrace, Grafana, Verilator, pytest, Jest, Vitest, Playwright}
+    \item \desc{\textbf{Frontend \& Tooling:} Next.js, React, React Native, Unity (URP), Linux, Git, Docker, GitHub Actions, Dynatrace, Grafana, Verilator, pytest, Playwright}
     \item \desc{\textbf{Languages:} Turkish (Native), English (Advanced), German (Beginner)}
     \item \desc{\textbf{Hobbies:} Wakeboarding, Kiteboarding, Surfing, Bouldering, Running, Traveling}
 \end{itemize}
