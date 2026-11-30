@@ -21,7 +21,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 | **[Garmin Athlete Analytics](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR-based weekly planning, LLM coaching, native macOS app | Python, MCP, pandas, Swift | 100+ tests · 72% coverage · CI · CodeQL |
 | **[Enterprise Operations Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard)** | Workforce delegation, daily audits and an SOP knowledge base with signed-session RBAC across Next.js and an Express API | Next.js 16, Express 5, Prisma, TypeORM | 23 tests · 97% API coverage · lint-clean CI · CodeQL |
 | **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas)** | Multi-tenant floor-plan builder, reservation lifecycle and live host console | Next.js 16, Prisma, Zustand, Zod | 22 unit + Playwright e2e tests · 98% line coverage of `lib/` · Docker · CodeQL |
-| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** · ▶ **[Play in browser](https://yigitsarpavci.itch.io/mountain-game)** | Open-world alpine sports game (2 maps, 20 lifts, 30 runs and links, heli-ski, NPCs, custom HLSL/URP shaders); code largely AI-assisted under my direction | C#, Unity 6 (URP), HLSL, WebGL | 351 EditMode tests · village scenes 13–15 → 46–62 fps (Unity Editor, Mac) · macOS and Web builds |
+| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** · ▶ **[Play in browser](https://yigitsarpavci.itch.io/mountain-game)** | Open-world alpine sports game (2 maps, 20 lifts, 30 runs and links, heli-ski, NPCs, custom HLSL/URP shaders); code largely AI-assisted under my direction | C#, Unity 6 (URP), HLSL, WebGL | 390 EditMode tests · village scenes 13–15 → 46–62 fps (Unity Editor, Mac) · macOS and Web builds |
 | **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab)** | Zero-libc x86-64 scheduler, bare-metal RV32I, C11 shell, CoreMark profiling, RISC-V pipeline/cache analysis, POSIX IPC game subsystem | x86-64, RISC-V, C11, Verilator | CI-graded modules · 443 IPC checks |
 
 **More:** [Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab) (C++17/Qt6 2048 compiled to WebAssembly with a [live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/), React Native Minesweeper; 372 + 14 tests) · [Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite) (constrained Dijkstra routing, indexed max-heaps, an AST interpreter, closed-form complexity analysis with exhaustive verification, and an MPI genome motif search with a task pool and pipelines; CI).
@@ -30,8 +30,8 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 ### Technical Skills
 
-- **Languages:** Python, Java, C#, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
-- **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
+- **Languages:** Python, Java, C#, HLSL, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
+- **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
 - **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
