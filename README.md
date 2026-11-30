@@ -1,6 +1,6 @@
 # Yiğit Sarp Avcı
 
-Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/2028) and **Backend Developer Intern at DefineX**. I build backend services, data pipelines and systems-level tooling, from FastAPI and Next.js platforms to bare-metal RISC-V and POSIX IPC, and I back my projects with tests, CI and security scanning.
+Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/2028) and **Backend Developer Intern at DefineX**. I build backend services, data pipelines and systems-level tooling, from FastAPI and Next.js platforms to bare-metal RISC-V and POSIX IPC, and most of my projects are backed by tests, CI and security scanning.
 
 ---
 
@@ -17,14 +17,14 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 | Project | What it is | Stack | Proof |
 | :-- | :-- | :-- | :-- |
-| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** | Procedural open-world alpine sports game (2 maps, 30 runs, 20 lifts, backcountry heli-ski, procedural IK character & physics, custom URP/WebGL2 shaders, NPC obstacle avoidance) | C#, Unity 6 (URP), HLSL, WebGL | 321 EditMode tests · automated playtests · 3.2x FPS speedup · macOS & WebGL builds |
-| **[Garmin Athlete Analytics](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR training-load modeling, LLM coaching, native macOS app | Python, MCP, pandas, Swift | 100+ tests · 76% coverage · CI · CodeQL |
+| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** | Open-world alpine sports game (2 maps, 20 lifts, 30 runs and links, heli-ski, NPCs, custom URP shaders); code largely AI-assisted under my direction | C#, Unity 6 (URP), HLSL, WebGL | 351 EditMode tests · village scenes 13–15 → 46–62 fps (Unity Editor, Mac) · macOS and Web builds |
+| **[Garmin Athlete Analytics](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR-based weekly planning, LLM coaching, native macOS app | Python, MCP, pandas, Swift | 100+ tests · 72% coverage · CI · CodeQL |
 | **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)** | One app: a simulated exchange (price-time order book, settlement, market maker), personal finance and portfolio risk, and a trading bot that trades on the book with synthetic or live Yahoo Finance prices | FastAPI, PostgreSQL, Next.js 16, Docker | 143 tests · 75% coverage · full-stack Docker CI · CodeQL |
 | **[Enterprise Operations Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard)** | Workforce delegation, daily audits and an SOP knowledge base with signed-session RBAC across Next.js and an Express API | Next.js 16, Express 5, Prisma, TypeORM | 23 tests · 97% API coverage · lint-clean CI · CodeQL |
-| **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas)** | Multi-tenant floor-plan builder, reservation lifecycle and live host console | Next.js 16, Prisma, Zustand, Zod | 21 unit + Playwright e2e tests · 98% security coverage · Docker · CodeQL |
+| **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas)** | Multi-tenant floor-plan builder, reservation lifecycle and live host console | Next.js 16, Prisma, Zustand, Zod | 22 unit + Playwright e2e tests · 98% line coverage of `lib/` · Docker · CodeQL |
 | **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab)** | Zero-libc x86-64 scheduler, bare-metal RV32I, C11 shell, CoreMark profiling, RISC-V pipeline/cache analysis, POSIX IPC game subsystem | x86-64, RISC-V, C11, Verilator | CI-graded modules · 443 IPC checks |
 
-**More:** [Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab) (C++17/Qt6 2048 compiled to WebAssembly with a [live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/), React Native Minesweeper; 372 + 14 tests) · [Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite) (Tarjan SCC, indexed max-heaps, an AST interpreter, closed-form complexity analysis with exhaustive verification, and an MPI genome motif search with a task pool and pipelines; CI).
+**More:** [Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab) (C++17/Qt6 2048 compiled to WebAssembly with a [live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/), React Native Minesweeper; 372 + 14 tests) · [Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite) (constrained Dijkstra routing, indexed max-heaps, an AST interpreter, closed-form complexity analysis with exhaustive verification, and an MPI genome motif search with a task pool and pipelines; CI).
 
 ---
 
