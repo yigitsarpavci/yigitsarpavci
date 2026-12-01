@@ -24,9 +24,9 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 ### More Projects
 
 - **[Enterprise Operations Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard):** workforce delegation, daily audits, and an SOP knowledge base with signed-session RBAC (Next.js, Express 5, Prisma, TypeORM; 23 tests, 97% API coverage).
-- **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** multi-tenant floor-plan builder, reservation lifecycle, and live host console (Next.js, Prisma, Zod; 22 unit tests and Playwright e2e).
+- **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** multi-tenant floor-plan builder, reservation lifecycle, and live host console (Next.js, Prisma, Zod; 23 unit tests and Playwright e2e).
 - **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** x86-64 scheduler, bare-metal RV32I pathfinding, C11 shell, CoreMark profiling, RISC-V pipeline and cache analysis, and a POSIX IPC game subsystem (443 checks).
-- **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** constrained Dijkstra routing, indexed max-heaps, an AST interpreter, verified complexity analysis, and a pair-project MPI genome motif search.
+- **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** constrained Dijkstra routing, indexed max-heaps, an AST interpreter, verified complexity analysis, and an MPI genome motif search.
 - **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** C++17/Qt 6 2048 compiled to WebAssembly ([live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/)) and a React Native Minesweeper (372 checks and 14 tests).
 
 ---
