@@ -17,7 +17,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 | Project | What it is | Stack | Proof |
 | :-- | :-- | :-- | :-- |
-| **[Mountain Game](https://github.com/yigitsarpavci/mountain-game)** | ▶ **[Browser demo](https://yigitsarpavci.itch.io/mountain-game)** (lighter graphics; the [full computer version](https://github.com/yigitsarpavci/mountain-game#play) shows it best). Desktop alpine sports game: two code-generated mountains (30 pistes and link trails, 20 lifts of five types), heli-skiing, a speed-riding wing, horses and vehicles, NPC crowds, ragdoll falls, and custom HLSL/URP shaders | C#, Unity 6 (URP), HLSL, WebGL | 400+ EditMode tests · village 13–15 → 46–62 fps (Unity Editor, Mac) · macOS build and web demo · CodeQL |
+| **[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)** | ▶ **[Browser demo](https://yigitsarpavci.itch.io/mountain-game)** (lighter graphics; the [full computer version](https://github.com/yigitsarpavci/mountain-game#play) shows it best). Desktop alpine sports game: two code-generated mountains (30 pistes and link trails, 20 lifts of five types), heli-skiing, a speed-riding wing, horses and vehicles, NPC crowds, ragdoll falls, and custom HLSL/URP shaders | C#, Unity 6 (URP), HLSL, WebGL | 400+ EditMode tests · village 13–15 → 46–62 fps (Unity Editor, Mac) · macOS build and web demo · CodeQL |
 | **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)** | A simulated exchange (price-time order book, settlement, and market maker), personal finance and portfolio risk, and a bot that trades on that book with synthetic or live Yahoo Finance prices | Python, FastAPI, PostgreSQL, Next.js 16, Docker | 143 tests · 75% coverage · full-stack Docker CI · CodeQL |
 | **[Garmin Athlete Analytics Platform](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR-based weekly planning, LLM coaching, and a native macOS app | Python, MCP, pandas, Swift | 100+ tests · 72% coverage · CI · CodeQL |
 
@@ -46,7 +46,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 - **Boğaziçi University** — B.Sc. in Computer Engineering *(09/2023 – Expected 06/2028)*
   - **Honors:** Ranked 314th out of 3.5M students in the National University Entrance Exam (YKS).
   - **Extracurriculars:** Executive Board Member & DJ at Radyo Boğaziçi; Active Member at ESTIEM; Work and Travel USA; Student-Athlete (sailing, skiing & windsurfing).
-  - **Volunteering:** Open Call Member at Industrial Engineering Club (BÜYAK); Educational Mentor to high school students.
+  - **Volunteering:** Open Call Member at Operations Research Club (BÜYAK); Educational Mentor to high school students.
 - **Kabataş Boys' High School** *(09/2018 – 06/2023 · GPA: 3.78/4.00, High Honors)*
   - **Extracurriculars:** Debate, Model United Nations (MUN), Entrepreneurship, and Coding Clubs.
   - **Volunteering:** Community Involvement Projects Club and TOÇEV (Tüvana Okuma İstekli Çocuk Eğitim Vakfı).
