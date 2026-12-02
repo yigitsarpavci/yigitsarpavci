@@ -1,6 +1,6 @@
 # Yiğit Sarp Avcı
 
-Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/2028) and **Backend Developer Intern at DefineX**. I build backend services, data pipelines, and systems-level tooling, from FastAPI and Next.js platforms to bare-metal RISC-V and POSIX IPC. Most of my projects are backed by tests, CI, and security scanning.
+Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/2028) and **Backend Developer Intern at DefineX**. I build backend services, data pipelines, and systems-level tooling, from FastAPI and Next.js platforms to bare-metal RISC-V, POSIX IPC, and multithreaded C. Most of my projects are backed by tests, CI, and security scanning.
 
 ---
 
@@ -25,7 +25,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 
 - **[Enterprise Operations & Knowledge Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard):** workforce delegation, daily audits, and an SOP knowledge base with signed-session RBAC (Next.js, Express 5, Prisma, TypeORM; 23 tests, 97% API coverage).
 - **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** multi-tenant floor-plan builder, reservation lifecycle, and live host console (Next.js, Prisma, Zod; 23 unit tests and Playwright e2e).
-- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** x86-64 scheduler, bare-metal RV32IM pathfinding, C11 shell, CoreMark profiling, RISC-V pipeline and cache analysis, and a POSIX IPC game subsystem (443 checks).
+- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** x86-64 scheduler, bare-metal RV32IM pathfinding, C11 shell, CoreMark profiling, RISC-V pipeline and cache analysis, a POSIX IPC game subsystem, and a pthread bank transaction engine (721 checks).
 - **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** constrained Dijkstra routing, indexed max-heaps, an AST interpreter, verified complexity analysis, and an MPI genome motif search.
 - **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** C++17/Qt 6 2048 compiled to WebAssembly ([live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/)) and a React Native Minesweeper (372 checks and 14 tests).
 
@@ -36,7 +36,7 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 - **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
 - **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
 - **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
-- **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, Git, Dynatrace, Grafana, Verilator, CMake, Make
+- **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
 
 ---
