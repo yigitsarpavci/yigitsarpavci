@@ -1,33 +1,57 @@
 # Yiğit Sarp Avcı
 
-Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/2028) and **Backend Developer Intern at DefineX**. I build backend services, data pipelines, and systems-level tooling, from FastAPI and Next.js platforms to bare-metal RISC-V, POSIX IPC, and multithreaded C. Most of my projects are backed by tests, CI, and security scanning.
+I like building things end to end: my own ski game with every mountain generated from code, my own stock exchange with a bot trading on its order book, a coach that reads my Garmin data. Most of the work is backend and systems; the projects below are where you can see it running.
 
 ---
 
-### Experience
+### Try it now
 
-- **Backend Developer Intern**, DefineX | Consulting, Technology & Labs *(09/2026 – Present)*: MCP integrations and RESTful pipelines that automate enterprise data extraction.
-- **Junior Consultant**, 180 Degrees Consulting *(10/2026 – Present)*: strategic advisory and impact models for social enterprises and non-profits.
-- **Site Reliability Engineering Intern**, Akbank *(07/2026 – 08/2026)*: Dynatrace and Grafana observability and alerting for core banking services.
-- **Software Engineering Intern**, Smash Mate *(06/2026 – 07/2026)*: Quarkus microservices and a React Native client for a pre-launch product.
+| | |
+| :-- | :-- |
+| ⛷️ **Alpine sports game, in the browser** | [Play the web demo](https://yigitsarpavci.itch.io/mountain-game) (lighter graphics) · [macOS download](https://github.com/yigitsarpavci/mountain-game/releases/latest) for the full version |
+| 🔢 **2048 compiled to WebAssembly** | [Play in the browser](https://yigitsarpavci.github.io/cross-platform-game-lab/): C++17 and Qt 6, no install |
 
 ---
 
 ### Featured Projects
 
-| Project | What it is | Stack | Proof |
-| :-- | :-- | :-- | :-- |
-| **[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)** | ▶ **[Browser demo](https://yigitsarpavci.itch.io/mountain-game)** (lighter graphics; the [full computer version](https://github.com/yigitsarpavci/mountain-game#play) shows it best). Desktop alpine sports game: two code-generated mountains (30 pistes and link trails, 20 lifts of five types), heli-skiing, a speed-riding wing, horses and vehicles, NPC crowds, ragdoll falls, and custom HLSL/URP shaders | C#, Unity 6 (URP), HLSL, WebGL | 400+ EditMode tests · village 13–15 → 46–62 fps (Unity Editor, Mac) · macOS build and web demo · CodeQL |
-| **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)** | A simulated exchange (price-time order book, settlement, and market maker), personal finance and portfolio risk, and a bot that trades on that book with synthetic or live Yahoo Finance prices | Python, FastAPI, PostgreSQL, Next.js 16, Docker | 143 tests · 75% coverage · full-stack Docker CI · CodeQL |
-| **[Garmin Athlete Analytics Platform](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)** | End-to-end analytics over 1 Hz `.fit` streams and HRV via MCP; ACWR-based weekly planning, LLM coaching, and a native macOS app | Python, MCP, pandas, Swift | 100+ tests · 72% coverage · CI · CodeQL |
+**[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)**: C#, Unity 6 (URP), HLSL
+
+<img src="https://raw.githubusercontent.com/yigitsarpavci/mountain-game/main/Screenshots/Zirve-run.png" width="640" alt="Skiing down a piste">
+
+There are no ready-made assets: two mountains, their pistes and lifts, the village and every character are built by C# code, and the snow and sky are custom HLSL shaders. Skiing, the speed-riding wing, horses and vehicles each run on their own small physics model, written as plain math so it can be tested without a scene.
+
+**[Trading Platform](https://github.com/yigitsarpavci/trading-platform)**: Python, FastAPI, PostgreSQL, Next.js, Docker
+
+<img src="https://raw.githubusercontent.com/yigitsarpavci/trading-platform/main/docs/screenshots/tour.gif" width="640" alt="Trading platform tour">
+
+Instead of calling a broker API, the project runs its own exchange: a limit-order book matched by price and time, with a market maker keeping it liquid. The trading bot does not get a shortcut; it sends orders into that same book like any other user, so its fills, slippage and losses are real within the simulation.
+
+**[Garmin Athlete Analytics Platform](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform)**: Python, MCP, pandas, Swift
+
+<img src="https://raw.githubusercontent.com/yigitsarpavci/garmin-athlete-analytics-platform/main/docs/screenshots/tour.gif" width="640" alt="Garmin analytics dashboard tour">
+
+Built for my own training: it pulls raw watch data (second-by-second `.fit` streams, overnight HRV) through MCP, judges whether this week's load is safe against the last four weeks, and plans the next week. Everything fits on one screen, and a small native macOS app wraps it.
+
+---
+
+### Engineering decisions worth a look
+
+- **No deadlocks without a global lock.** The pthread bank engine locks the two accounts of a transfer [always in ascending id order](https://github.com/yigitsarpavci/low-level-systems-lab/blob/d3a4e8b485437394569483307f76193bd49f3434/08-pthread-bank-transaction-engine/bank_engine.c#L428-L433), so two opposite transfers can never wait on each other, while unrelated transfers run in parallel.
+- **One bot, however many servers.** With several API workers each would start its own trading loop and buy everything twice; a [PostgreSQL advisory lock](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/bot/runner.py#L316-L331) elects exactly one runner.
+- **Fair matching.** The [order matcher](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/services/trading.py#L157) fills by price, then by arrival time, always at the resting order's price, as real exchanges do.
+- **Staying signed in without hammering Garmin.** The [session keep-alive](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L265) checks every 4 minutes but only contacts Garmin after [14 quiet minutes](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L124), so the login survives without looking like a bot.
+- **A whole world from one menu click.** [`WorldBuilder`](https://github.com/yigitsarpavci/mountain-game/blob/23fbfe68712b6a264e2add93941b5d8f018c3216/Assets/Game/Editor/WorldBuilder.cs) rebuilds every map, lift and village from code, so a design change never means hand-editing a scene.
+
+---
 
 ### More Projects
 
-- **[Enterprise Operations & Knowledge Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard):** workforce delegation, daily audits, and an SOP knowledge base with signed-session RBAC (Next.js, Express 5, Prisma, TypeORM; 23 tests, 97% API coverage).
-- **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** multi-tenant floor-plan builder, reservation lifecycle, and live host console (Next.js, Prisma, Zod; 23 unit tests and Playwright e2e).
-- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** x86-64 scheduler, bare-metal RV32IM pathfinding, C11 shell, CoreMark profiling, RISC-V pipeline and cache analysis, a POSIX IPC game subsystem, and a pthread bank transaction engine (721 checks).
-- **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** constrained Dijkstra routing, indexed max-heaps, an AST interpreter, verified complexity analysis, and an MPI genome motif search.
-- **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** C++17/Qt 6 2048 compiled to WebAssembly ([live demo](https://yigitsarpavci.github.io/cross-platform-game-lab/)) and a React Native Minesweeper (372 checks and 14 tests).
+- **[Enterprise Operations & Knowledge Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard):** task delegation, daily audits and an SOP knowledge base behind one signed session cookie (Next.js, Express 5, Prisma, TypeORM).
+- **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** drag-and-drop floor plans, reservations and a live host console, with each restaurant's data kept apart (Next.js, Prisma, Zod).
+- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** from a scheduler with no C library at all to bare-metal RISC-V, a Unix shell, CPU pipeline and cache studies, and the pthread bank above (x86-64 and RISC-V assembly, C11).
+- **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** routing, heap-based matching, a small language interpreter, complexity proofs checked by brute force, and parallel DNA search with MPI (Java, Python).
+- **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** the 2048 above and a React Native Minesweeper (C++17, Qt 6, TypeScript).
 
 ---
 
@@ -38,29 +62,3 @@ Computer Engineering student at **Boğaziçi University** (B.Sc., expected 06/20
 - **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
-
----
-
-### Education
-
-- **Boğaziçi University** — B.Sc. in Computer Engineering *(09/2023 – Expected 06/2028)*
-  - **Honors:** Ranked 314th out of 3.5M students in the National University Entrance Exam (YKS).
-  - **Extracurriculars:** Executive Board Member & DJ at Radyo Boğaziçi; Active Member at ESTIEM; Work and Travel USA; Student-Athlete (sailing, skiing & windsurfing).
-  - **Volunteering:** Open Call Member at Operations Research Club (BÜYAK); Educational Mentor to high school students.
-- **Kabataş Boys' High School** *(09/2018 – 06/2023 · GPA: 3.78/4.00, High Honors)*
-  - **Extracurriculars:** Debate, Model United Nations (MUN), Entrepreneurship, and Coding Clubs.
-  - **Volunteering:** Community Involvement Projects Club and TOÇEV (Tüvana Okuma İstekli Çocuk Eğitim Vakfı).
-
----
-
-### Languages
-
-- **Turkish:** Native · **English:** Advanced / Professional Working Proficiency · **German:** Beginner / Elementary
-
-### Hobbies & Interests
-
-- Wakeboarding, Kiteboarding, Surfing, Bouldering, Running, Traveling
-
-### Resume
-
-- **CV / Resume:** [View / Download (PDF)](./cv/Yigit_Sarp_Avci_CV.pdf)
