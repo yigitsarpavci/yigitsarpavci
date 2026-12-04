@@ -49,7 +49,7 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 
 - **[Enterprise Operations & Knowledge Platform](https://github.com/yigitsarpavci/enterprise-admin-dashboard):** task delegation, daily audits and an SOP knowledge base behind one signed session cookie (Next.js, Express 5, Prisma, TypeORM).
 - **[Restaurant Table Management SaaS](https://github.com/yigitsarpavci/restaurant-floor-plan-saas):** drag-and-drop floor plans, reservations and a live host console, with each restaurant's data kept apart (Next.js, Prisma, Zod).
-- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** from a scheduler with no C library at all to bare-metal RISC-V, a Unix shell, CPU pipeline and cache studies, and the pthread bank above (x86-64 and RISC-V assembly, C11).
+- **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** from a scheduler with no C library at all to bare-metal RISC-V, a C command interpreter, CPU pipeline and cache studies, and the pthread bank above (x86-64 and RISC-V assembly, C11).
 - **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** routing, heap-based matching, a small language interpreter, complexity proofs checked by brute force, and parallel DNA search with MPI (Java, Python).
 - **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** the 2048 above and a React Native Minesweeper (C++17, Qt 6, TypeScript).
 
