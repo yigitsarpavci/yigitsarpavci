@@ -57,7 +57,7 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 
 ### Technical Skills
 
-- **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog
+- **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog (RTL analysis)
 - **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
 - **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
