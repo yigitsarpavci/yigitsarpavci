@@ -8,7 +8,7 @@ I like building things end to end: my own ski game with every mountain generated
 
 | | |
 | :-- | :-- |
-| ⛷️ **Alpine sports game, in the browser** | [Play the web demo](https://yigitsarpavci.itch.io/mountain-game) (lighter graphics) · [macOS download](https://github.com/yigitsarpavci/mountain-game/releases/latest) for the full version |
+| ⛷️ **Alpine sports game, in the browser** | [Play the web demo](https://yigitsarpavci.itch.io/mountain-game) (lighter graphics, Bansko map only) · [macOS download](https://github.com/yigitsarpavci/mountain-game/releases/latest) for the full version |
 | 🔢 **2048 compiled to WebAssembly** | [Play in the browser](https://yigitsarpavci.github.io/cross-platform-game-lab/): C++17 and Qt 6, no install |
 
 ---
