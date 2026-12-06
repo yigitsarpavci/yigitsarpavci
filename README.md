@@ -19,7 +19,7 @@ I like building things end to end: my own ski game with every mountain generated
 
 <img src="https://raw.githubusercontent.com/yigitsarpavci/mountain-game/main/Screenshots/Zirve-run.png" width="640" alt="Skiing down a piste">
 
-There are no ready-made assets: two mountains, their pistes and lifts, the village and every character are built by C# code, and the snow and sky are custom HLSL shaders. Skiing, the speed-riding wing, horses and vehicles each run on their own small physics model, written as plain math so it can be tested without a scene.
+Two maps (the larger one with three linked peaks), 51 pistes, 29 lifts, the village and every character are built by C# code, and the snow and sky are custom HLSL shaders; sounds are CC0 recordings. You can play it online with friends, and fly a wingsuit off the summits. Skiing, the speed-riding wing, horses and vehicles each run on their own small physics model, written as plain math so it can be tested without a scene.
 
 **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)**: Python, FastAPI, PostgreSQL, Next.js, Docker
 
