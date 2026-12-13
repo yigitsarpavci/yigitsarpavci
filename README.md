@@ -15,7 +15,7 @@ I like building things end to end: my own ski game with every mountain generated
 
 ### Featured Projects
 
-**[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)**: C#, Unity 6 (URP), HLSL
+**[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)**: C#, Unity 6 (URP), HLSL, Blender (Python)
 
 <img src="https://raw.githubusercontent.com/yigitsarpavci/mountain-game/main/Screenshots/Zirve-run.png" width="640" alt="Skiing down a piste">
 
@@ -59,6 +59,6 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 
 - **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog (RTL analysis)
 - **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
-- **Frontend & Mobile:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), WebGL/WebAssembly, Qt 6
+- **Frontend, Mobile & Graphics:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), Blender (Python), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
