@@ -52,13 +52,14 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 - **[Low-Level Systems & Architecture Lab](https://github.com/yigitsarpavci/low-level-systems-lab):** from a scheduler with no C library at all to bare-metal RISC-V, a C command interpreter, CPU pipeline and cache studies, and the pthread bank above (x86-64 and RISC-V assembly, C11).
 - **[Data Structures & Algorithms Suite](https://github.com/yigitsarpavci/data-structures-and-algorithms-suite):** routing, heap-based matching, a small language interpreter, complexity proofs checked by brute force, parallel DNA search with MPI, and randomized 3-SAT solvers (Java, Python).
 - **[Cross-Platform & WebAssembly Game Lab](https://github.com/yigitsarpavci/cross-platform-game-lab):** the 2048 above and a React Native Minesweeper (C++17, Qt 6, TypeScript).
+- **[Probability & Statistics Project](https://github.com/yigitsarpavci/probability-and-statistics-project):** one executed notebook that models arrivals with a Poisson fit, picks the cheapest number of stations, classifies with Naive Bayes, tests two methods and forecasts with prediction intervals (Python, SciPy, pandas).
 
 ---
 
 ### Technical Skills
 
 - **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog (RTL analysis)
-- **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
+- **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, pandas, NumPy, SciPy, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
 - **Frontend, Mobile & Graphics:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), Blender (Python), WebGL/WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
