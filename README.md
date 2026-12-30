@@ -8,18 +8,18 @@ I like building things end to end: my own ski game with every mountain generated
 
 | | |
 | :-- | :-- |
-| ⛷️ **Alpine sports game, in the browser** | [Play the web demo](https://yigitsarpavci.itch.io/mountain-game) (lighter graphics, Bansko map only) · [macOS download](https://github.com/yigitsarpavci/mountain-game/releases/latest) for the full version |
+| ⛷️ **Sidecountry, my alpine sports game** (in development) | [Download the newest build](https://github.com/yigitsarpavci/mountain-game/releases/latest) for macOS (Apple Silicon) or Windows |
 | 🔢 **2048 compiled to WebAssembly** | [Play in the browser](https://yigitsarpavci.github.io/cross-platform-game-lab/): C++17 and Qt 6, no install |
 
 ---
 
 ### Featured Projects
 
-**[Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)**: C#, Unity 6 (URP), HLSL, Blender (Python)
+**[Sidecountry: Open-World Alpine Sports Game](https://github.com/yigitsarpavci/mountain-game)** (in development, macOS and Windows): C#, Unity 6 (URP), HLSL, Blender (Python)
 
-<img src="https://raw.githubusercontent.com/yigitsarpavci/mountain-game/main/Screenshots/Zirve-run.png" width="640" alt="Skiing down a piste">
+<img src="https://raw.githubusercontent.com/yigitsarpavci/mountain-game/main/Screenshots/snowboard.jpg" width="640" alt="Snowboarder carving at sunset">
 
-Two maps (the larger one with three linked peaks), 51 pistes and 29 lifts: terrain, lifts and village are built by C# code and Blender scripts, and the snow and sky are custom HLSL shaders; character base bodies and sounds are CC0 assets. You can play it online with friends, and fly a wingsuit off the summits. Skiing, the speed-riding wing, horses and vehicles each run on their own small physics model, written as plain math so it can be tested without a scene.
+One open map with four linked mountains, two villages, 58 pistes and link trails and 30 lifts: terrain, lifts and villages are built by C# code and Blender scripts, and the snow and sky are custom HLSL shaders; character base bodies and most sounds are CC0 assets. You can ride online with friends, race timed courses, climb ice and fly a wingsuit off the summits. Skiing, the speed-riding wing, horses and vehicles each run on their own small physics model, written as plain math so it can be tested without a scene. I am still working on it; the newest playable build is always on the [Releases page](https://github.com/yigitsarpavci/mountain-game/releases/latest).
 
 **[Trading Platform](https://github.com/yigitsarpavci/trading-platform)**: Python, FastAPI, PostgreSQL, Next.js, Docker
 
@@ -41,7 +41,7 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 - **One bot, however many servers.** With several API workers each would start its own trading loop and buy everything twice; a [PostgreSQL advisory lock](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/bot/runner.py#L316-L331) elects exactly one runner.
 - **Fair matching.** The [order matcher](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/services/trading.py#L157) fills by price, then by arrival time, always at the resting order's price, as real exchanges do.
 - **Staying signed in without hammering Garmin.** The [session keep-alive](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L265) checks every 4 minutes but only contacts Garmin after [14 quiet minutes](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L124), so the login survives without needless requests.
-- **A whole world from one menu click.** [`WorldBuilder`](https://github.com/yigitsarpavci/mountain-game/blob/23fbfe68712b6a264e2add93941b5d8f018c3216/Assets/Game/Editor/WorldBuilder.cs) rebuilds every map, lift and village from code, so a design change never means hand-editing a scene.
+- **A whole world from one menu click.** [`PrototypeSceneBuilder`](https://github.com/yigitsarpavci/mountain-game/blob/3a27a04c1f64eb1fe38af6ccc33cb5b763244b35/Assets/Game/Editor/PrototypeSceneBuilder.cs) rebuilds the whole map, its lifts and both villages from code, so a design change never means hand-editing a scene.
 
 ---
 
@@ -60,6 +60,6 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 
 - **Languages:** Python, Java, C#, HLSL, Swift, TypeScript, C/C++, SQL, Bash, JavaScript, x86-64 and RISC-V Assembly, SystemVerilog (RTL analysis)
 - **Backend & Data:** FastAPI, Quarkus, Express, REST APIs, WebSockets, MCP, MPI, pandas, NumPy, SciPy, PostgreSQL, SQLite, SQLAlchemy, Prisma, TypeORM
-- **Frontend, Mobile & Graphics:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), Blender (Python), WebGL/WebAssembly, Qt 6
+- **Frontend, Mobile & Graphics:** Next.js (App Router), React, React Native, Expo, Tailwind CSS, Zustand, Unity 6 (URP), Blender (Python), WebAssembly, Qt 6
 - **DevOps & Observability:** Docker, Docker Compose, GitHub Actions, Linux/POSIX, pthreads, Git, Dynatrace, Grafana, Verilator, CMake, Make
 - **Testing & Security:** pytest, Jest, Vitest, Supertest, Playwright, CodeQL, Dependabot, JWT/bcrypt authentication, RBAC
