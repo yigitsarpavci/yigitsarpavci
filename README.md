@@ -41,7 +41,7 @@ Built for my own training: it pulls raw watch data (second-by-second `.fit` stre
 - **One bot, however many servers.** With several API workers each would start its own trading loop and buy everything twice; a [PostgreSQL advisory lock](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/bot/runner.py#L316-L331) elects exactly one runner.
 - **Fair matching.** The [order matcher](https://github.com/yigitsarpavci/trading-platform/blob/91c97a3d0da89b5cd72f5f2448cbf6c17b232ce1/backend/app/services/trading.py#L157) fills by price, then by arrival time, always at the resting order's price, as real exchanges do.
 - **Staying signed in without hammering Garmin.** The [session keep-alive](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L265) checks every 4 minutes but only contacts Garmin after [14 quiet minutes](https://github.com/yigitsarpavci/garmin-athlete-analytics-platform/blob/3dc3eacecbdda6b3c0c6c9ee97249c77d36d8a64/app/server.py#L124), so the login survives without needless requests.
-- **A whole world from one menu click.** [`PrototypeSceneBuilder`](https://github.com/yigitsarpavci/mountain-game/blob/3a27a04c1f64eb1fe38af6ccc33cb5b763244b35/Assets/Game/Editor/PrototypeSceneBuilder.cs) rebuilds the whole map, its lifts and both villages from code, so a design change never means hand-editing a scene.
+- **A whole world from one menu click.** In Sidecountry one builder script regenerates the whole map, its lifts and both villages from code, so a design change never means hand-editing a scene.
 
 ---
 
